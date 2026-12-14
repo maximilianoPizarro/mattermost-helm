@@ -4,8 +4,42 @@ entries:
   - annotations:
       charts.openshift.io/name: mattermost
     apiVersion: v2
+    appVersion: 10.11.26
+    created: "2026-12-14T12:01:20.3286867-03:00"
+    dependencies:
+    - condition: mysql.enabled
+      name: mysql
+      repository: https://charts.helm.sh/stable
+      version: 1.6.4
+    description: Mattermost Team Edition is an open-source, self-hosted messaging
+      platform for teams. It offers a free, community-driven solution for secure,
+      private collaboration. Features include group and direct messaging, file sharing,
+      and powerful search, giving your team a modern communication hub.
+    digest: 7bb8820da8233b0ea40df70d0190e22768f201cbdef151f99a29ecb9e2e156c5
+    home: https://mattermost.com
+    icon: https://user-images.githubusercontent.com/7205829/137170381-fe86eef0-bccc-4fdd-8e92-b258884ebdd7.png
+    keywords:
+    - mattermost
+    - communication
+    - team collaboration
+    kubeVersion: '>=1.20.0'
+    maintainers:
+    - email: maximiliano.pizarro.5@gmail.com
+      name: Maximiliano Pizarro
+      url: http://www.linkedin.com/in/maximiliano-gregorio-pizarro-consultor-it
+    name: mattermost-team-edition
+    sources:
+    - https://github.com/mattermost/mattermost-server
+    - https://github.com/mattermost/mattermost-helm
+    type: application
+    urls:
+    - mattermost-team-edition-6.6.84.tgz
+    version: 6.6.84
+  - annotations:
+      charts.openshift.io/name: mattermost
+    apiVersion: v2
     appVersion: 10.11.2
-    created: "2025-09-03T10:51:39.5258924-03:00"
+    created: "2026-12-14T12:01:20.3271817-03:00"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -35,4 +69,4 @@ entries:
     urls:
     - mattermost-team-edition-6.6.83.tgz
     version: 6.6.83
-generated: "2025-09-03T10:51:39.5243618-03:00"
+generated: "2026-12-14T12:01:20.325189-03:00"
